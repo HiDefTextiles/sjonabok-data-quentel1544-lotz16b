@@ -1,0 +1,5447 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "archive_item": "Quentel1544EinNewMET",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n0/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        2034,
+        2557
+      ],
+      "candidates": [
+        {
+          "name": "n0_b1",
+          "box": [
+            144,
+            0,
+            2034,
+            2557
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 79,
+          "cols": 59,
+          "pitch_x": 31.46,
+          "pitch_y": 31.46,
+          "threshold": 0.686,
+          "uncertain": 325,
+          "fill": 0.222
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n1/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        525,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n1_b1",
+          "box": [
+            88,
+            65,
+            428,
+            569
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 45,
+          "cols": 31,
+          "pitch_x": 11.1,
+          "pitch_y": 11.1,
+          "threshold": 0.655,
+          "uncertain": 313,
+          "fill": 0.454
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n2/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        490,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n2_b1",
+          "box": [
+            112,
+            60,
+            406,
+            504
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 15,
+          "cols": 35,
+          "pitch_x": 8.31,
+          "pitch_y": 8.31,
+          "threshold": 0.667,
+          "uncertain": 136,
+          "fill": 0.59,
+          "grid_id": "quentel1544-lotz16b_2_p1"
+        },
+        {
+          "name": "n2_b2",
+          "box": [
+            112,
+            60,
+            406,
+            504
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 8,
+          "cols": 35,
+          "pitch_x": 8.31,
+          "pitch_y": 8.31,
+          "threshold": 0.667,
+          "uncertain": 110,
+          "fill": 0.604,
+          "grid_id": "quentel1544-lotz16b_2_p2"
+        },
+        {
+          "name": "n2_b3",
+          "box": [
+            112,
+            60,
+            406,
+            504
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 21,
+          "cols": 35,
+          "pitch_x": 8.31,
+          "pitch_y": 8.31,
+          "threshold": 0.667,
+          "uncertain": 252,
+          "fill": 0.55,
+          "grid_id": "quentel1544-lotz16b_2_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n3/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        515,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n3_b1",
+          "box": [
+            117,
+            70,
+            402,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 11,
+          "cols": 35,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.651,
+          "uncertain": 127,
+          "fill": 0.403,
+          "grid_id": "quentel1544-lotz16b_3_p1"
+        },
+        {
+          "name": "n3_b2",
+          "box": [
+            117,
+            70,
+            402,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 10,
+          "cols": 36,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.651,
+          "uncertain": 126,
+          "fill": 0.483,
+          "grid_id": "quentel1544-lotz16b_3_p2"
+        },
+        {
+          "name": "n3_b3",
+          "box": [
+            117,
+            70,
+            402,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 12,
+          "cols": 35,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.651,
+          "uncertain": 154,
+          "fill": 0.507,
+          "grid_id": "quentel1544-lotz16b_3_p3"
+        },
+        {
+          "name": "n3_b4",
+          "box": [
+            117,
+            70,
+            402,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 8,
+          "cols": 35,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.651,
+          "uncertain": 91,
+          "fill": 0.593,
+          "grid_id": "quentel1544-lotz16b_3_p4"
+        },
+        {
+          "name": "n3_b5",
+          "box": [
+            117,
+            70,
+            402,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 10,
+          "cols": 35,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.651,
+          "uncertain": 99,
+          "fill": 0.463,
+          "grid_id": "quentel1544-lotz16b_3_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n4/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        479,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n4_b1",
+          "box": [
+            91,
+            68,
+            372,
+            507
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 22,
+          "pitch_x": 12.85,
+          "pitch_y": 12.85,
+          "threshold": 0.655,
+          "uncertain": 59,
+          "fill": 0.555,
+          "grid_id": "quentel1544-lotz16b_4_p1"
+        },
+        {
+          "name": "n4_b2",
+          "box": [
+            91,
+            68,
+            372,
+            507
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 8,
+          "cols": 21,
+          "pitch_x": 12.85,
+          "pitch_y": 12.85,
+          "threshold": 0.655,
+          "uncertain": 58,
+          "fill": 0.512,
+          "grid_id": "quentel1544-lotz16b_4_p2"
+        },
+        {
+          "name": "n4_b3",
+          "box": [
+            91,
+            68,
+            372,
+            507
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 7,
+          "cols": 21,
+          "pitch_x": 12.85,
+          "pitch_y": 12.85,
+          "threshold": 0.655,
+          "uncertain": 71,
+          "fill": 0.197,
+          "grid_id": "quentel1544-lotz16b_4_p3"
+        },
+        {
+          "name": "n4_b4",
+          "box": [
+            91,
+            68,
+            372,
+            507
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 7,
+          "cols": 22,
+          "pitch_x": 12.85,
+          "pitch_y": 12.85,
+          "threshold": 0.655,
+          "uncertain": 59,
+          "fill": 0.279,
+          "grid_id": "quentel1544-lotz16b_4_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n5/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        529,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n5_b1",
+          "box": [
+            133,
+            63,
+            421,
+            509
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 9,
+          "cols": 22,
+          "pitch_x": 13.03,
+          "pitch_y": 13.03,
+          "threshold": 0.663,
+          "uncertain": 88,
+          "fill": 0.47,
+          "grid_id": "quentel1544-lotz16b_5_p1"
+        },
+        {
+          "name": "n5_b2",
+          "box": [
+            133,
+            63,
+            421,
+            509
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 9,
+          "cols": 22,
+          "pitch_x": 13.03,
+          "pitch_y": 13.03,
+          "threshold": 0.663,
+          "uncertain": 81,
+          "fill": 0.611,
+          "grid_id": "quentel1544-lotz16b_5_p2"
+        },
+        {
+          "name": "n5_b3",
+          "box": [
+            133,
+            63,
+            421,
+            509
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 21,
+          "pitch_x": 13.03,
+          "pitch_y": 13.03,
+          "threshold": 0.663,
+          "uncertain": 38,
+          "fill": 0.651,
+          "grid_id": "quentel1544-lotz16b_5_p3"
+        },
+        {
+          "name": "n5_b4",
+          "box": [
+            133,
+            63,
+            421,
+            509
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 21,
+          "pitch_x": 13.03,
+          "pitch_y": 13.03,
+          "threshold": 0.663,
+          "uncertain": 58,
+          "fill": 0.413,
+          "grid_id": "quentel1544-lotz16b_5_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n6/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n6_b1",
+          "box": [
+            101,
+            68,
+            391,
+            512
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 12,
+          "cols": 37,
+          "pitch_x": 7.87,
+          "pitch_y": 7.87,
+          "threshold": 0.647,
+          "uncertain": 151,
+          "fill": 0.473,
+          "grid_id": "quentel1544-lotz16b_6_p1"
+        },
+        {
+          "name": "n6_b2",
+          "box": [
+            101,
+            68,
+            391,
+            512
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 13,
+          "cols": 36,
+          "pitch_x": 7.87,
+          "pitch_y": 7.87,
+          "threshold": 0.647,
+          "uncertain": 129,
+          "fill": 0.464,
+          "grid_id": "quentel1544-lotz16b_6_p2"
+        },
+        {
+          "name": "n6_b3",
+          "box": [
+            101,
+            68,
+            391,
+            512
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 29,
+          "cols": 37,
+          "pitch_x": 7.87,
+          "pitch_y": 7.87,
+          "threshold": 0.647,
+          "uncertain": 348,
+          "fill": 0.557,
+          "grid_id": "quentel1544-lotz16b_6_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        528,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n7_b1",
+          "box": [
+            132,
+            60,
+            422,
+            507
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 17,
+          "cols": 28,
+          "pitch_x": 10.25,
+          "pitch_y": 10.25,
+          "threshold": 0.557,
+          "uncertain": 153,
+          "fill": 0.357,
+          "grid_id": "quentel1544-lotz16b_7_p1"
+        },
+        {
+          "name": "n7_b2",
+          "box": [
+            132,
+            60,
+            422,
+            507
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 17,
+          "cols": 27,
+          "pitch_x": 10.25,
+          "pitch_y": 10.25,
+          "threshold": 0.557,
+          "uncertain": 191,
+          "fill": 0.34,
+          "grid_id": "quentel1544-lotz16b_7_p2"
+        },
+        {
+          "name": "n7_b3",
+          "box": [
+            132,
+            60,
+            422,
+            507
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 6,
+          "cols": 27,
+          "pitch_x": 10.25,
+          "pitch_y": 10.25,
+          "threshold": 0.557,
+          "uncertain": 62,
+          "fill": 0.198,
+          "grid_id": "quentel1544-lotz16b_7_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        503,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            125,
+            70,
+            411,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 23,
+          "cols": 30,
+          "pitch_x": 8.95,
+          "pitch_y": 8.95,
+          "threshold": 0.584,
+          "uncertain": 278,
+          "fill": 0.451,
+          "grid_id": "quentel1544-lotz16b_8_p1"
+        },
+        {
+          "name": "n8_b2",
+          "box": [
+            125,
+            70,
+            411,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 10,
+          "cols": 31,
+          "pitch_x": 8.95,
+          "pitch_y": 8.95,
+          "threshold": 0.584,
+          "uncertain": 124,
+          "fill": 0.474,
+          "grid_id": "quentel1544-lotz16b_8_p2"
+        },
+        {
+          "name": "n8_b3",
+          "box": [
+            125,
+            70,
+            411,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 11,
+          "cols": 31,
+          "pitch_x": 8.95,
+          "pitch_y": 8.95,
+          "threshold": 0.584,
+          "uncertain": 147,
+          "fill": 0.302,
+          "grid_id": "quentel1544-lotz16b_8_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        525,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            117,
+            70,
+            408,
+            521
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 25,
+          "cols": 32,
+          "pitch_x": 8.8,
+          "pitch_y": 8.8,
+          "threshold": 0.596,
+          "uncertain": 367,
+          "fill": 0.459,
+          "grid_id": "quentel1544-lotz16b_9_p1"
+        },
+        {
+          "name": "n9_b2",
+          "box": [
+            117,
+            70,
+            408,
+            521
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 24,
+          "cols": 32,
+          "pitch_x": 8.8,
+          "pitch_y": 8.8,
+          "threshold": 0.596,
+          "uncertain": 275,
+          "fill": 0.387,
+          "grid_id": "quentel1544-lotz16b_9_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n10/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            151,
+            67,
+            377,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 5,
+          "cols": 22,
+          "pitch_x": 10.11,
+          "pitch_y": 10.11,
+          "threshold": 0.565,
+          "uncertain": 50,
+          "fill": 0.355,
+          "grid_id": "quentel1544-lotz16b_10_p1"
+        },
+        {
+          "name": "n10_b2",
+          "box": [
+            151,
+            67,
+            377,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 37,
+          "cols": 22,
+          "pitch_x": 10.11,
+          "pitch_y": 10.11,
+          "threshold": 0.565,
+          "uncertain": 367,
+          "fill": 0.453,
+          "grid_id": "quentel1544-lotz16b_10_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        519,
+        624
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n12/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        496,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n12_b1",
+          "box": [
+            89,
+            72,
+            372,
+            510
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 17,
+          "cols": 69,
+          "pitch_x": 4.12,
+          "pitch_y": 4.12,
+          "threshold": 0.388,
+          "uncertain": 196,
+          "fill": 0.298,
+          "grid_id": "quentel1544-lotz16b_12_p1"
+        },
+        {
+          "name": "n12_b2",
+          "box": [
+            89,
+            72,
+            372,
+            510
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 16,
+          "cols": 68,
+          "pitch_x": 4.12,
+          "pitch_y": 4.12,
+          "threshold": 0.388,
+          "uncertain": 177,
+          "fill": 0.299,
+          "grid_id": "quentel1544-lotz16b_12_p2"
+        },
+        {
+          "name": "n12_b3",
+          "box": [
+            89,
+            72,
+            372,
+            510
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 17,
+          "cols": 68,
+          "pitch_x": 4.12,
+          "pitch_y": 4.12,
+          "threshold": 0.388,
+          "uncertain": 313,
+          "fill": 0.251,
+          "grid_id": "quentel1544-lotz16b_12_p3"
+        },
+        {
+          "name": "n12_b4",
+          "box": [
+            89,
+            72,
+            372,
+            510
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 16,
+          "cols": 67,
+          "pitch_x": 4.12,
+          "pitch_y": 4.12,
+          "threshold": 0.388,
+          "uncertain": 236,
+          "fill": 0.223,
+          "grid_id": "quentel1544-lotz16b_12_p4"
+        },
+        {
+          "name": "n12_b5",
+          "box": [
+            89,
+            72,
+            372,
+            510
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 16,
+          "cols": 69,
+          "pitch_x": 4.12,
+          "pitch_y": 4.12,
+          "threshold": 0.388,
+          "uncertain": 242,
+          "fill": 0.293,
+          "grid_id": "quentel1544-lotz16b_12_p5"
+        },
+        {
+          "name": "n12_b6",
+          "box": [
+            89,
+            72,
+            372,
+            510
+          ],
+          "angle": -1.0500000000000052,
+          "rows": 19,
+          "cols": 69,
+          "pitch_x": 4.12,
+          "pitch_y": 4.12,
+          "threshold": 0.388,
+          "uncertain": 385,
+          "fill": 0.394,
+          "grid_id": "quentel1544-lotz16b_12_p6"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n13/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        504,
+        624
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n14/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        494,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            93,
+            67,
+            373,
+            502
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 8,
+          "cols": 25,
+          "pitch_x": 10.69,
+          "pitch_y": 10.69,
+          "threshold": 0.608,
+          "uncertain": 24,
+          "fill": 0.255
+        },
+        {
+          "name": "n14_b2",
+          "box": [
+            93,
+            67,
+            373,
+            502
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 29,
+          "cols": 25,
+          "pitch_x": 10.69,
+          "pitch_y": 10.69,
+          "threshold": 0.608,
+          "uncertain": 172,
+          "fill": 0.374
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n14_d1",
+            "box": [
+              0,
+              0,
+              494,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 152,
+            "cols": 121,
+            "pitch_x": 4.12,
+            "pitch_y": 4.12,
+            "threshold": 0.314,
+            "uncertain": 903,
+            "fill": 0.274,
+            "grid_id": "quentel1544-lotz16b_14_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n15/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        503,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n15_b1",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 23,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 51,
+          "fill": 0.293,
+          "grid_id": "quentel1544-lotz16b_15_p1"
+        },
+        {
+          "name": "n15_b2",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 23,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 28,
+          "fill": 0.826,
+          "grid_id": "quentel1544-lotz16b_15_p2"
+        },
+        {
+          "name": "n15_b3",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 16,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 25,
+          "fill": 0.781,
+          "grid_id": "quentel1544-lotz16b_15_p3"
+        },
+        {
+          "name": "n15_b4",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 6,
+          "cols": 24,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 60,
+          "fill": 0.507,
+          "grid_id": "quentel1544-lotz16b_15_p4"
+        },
+        {
+          "name": "n15_b5",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 23,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 63,
+          "fill": 0.554,
+          "grid_id": "quentel1544-lotz16b_15_p5"
+        },
+        {
+          "name": "n15_b6",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 23,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 37,
+          "fill": 0.717,
+          "grid_id": "quentel1544-lotz16b_15_p6"
+        },
+        {
+          "name": "n15_b7",
+          "box": [
+            169,
+            61,
+            404,
+            532
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 4,
+          "cols": 23,
+          "pitch_x": 9.62,
+          "pitch_y": 9.62,
+          "threshold": 0.584,
+          "uncertain": 35,
+          "fill": 0.196,
+          "grid_id": "quentel1544-lotz16b_15_p7"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n16/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        501,
+        625
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n17/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        521,
+        624
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n18/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            99,
+            65,
+            383,
+            530
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 65,
+          "cols": 40,
+          "pitch_x": 7.1,
+          "pitch_y": 7.1,
+          "threshold": 0.486,
+          "uncertain": 642,
+          "fill": 0.467
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n18_d1",
+            "box": [
+              0,
+              0,
+              497,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 151,
+            "cols": 120,
+            "pitch_x": 4.14,
+            "pitch_y": 4.14,
+            "threshold": 0.278,
+            "uncertain": 1386,
+            "fill": 0.433,
+            "grid_id": "quentel1544-lotz16b_18_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n19/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n19_b1",
+          "box": [
+            138,
+            65,
+            417,
+            528
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 50,
+          "cols": 76,
+          "pitch_x": 3.67,
+          "pitch_y": 3.67,
+          "threshold": 0.396,
+          "uncertain": 635,
+          "fill": 0.64,
+          "grid_id": "quentel1544-lotz16b_19_p1"
+        },
+        {
+          "name": "n19_b2",
+          "box": [
+            138,
+            65,
+            417,
+            528
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 51,
+          "cols": 77,
+          "pitch_x": 3.67,
+          "pitch_y": 3.67,
+          "threshold": 0.396,
+          "uncertain": 545,
+          "fill": 0.524,
+          "grid_id": "quentel1544-lotz16b_19_p2"
+        },
+        {
+          "name": "n19_b3",
+          "box": [
+            138,
+            65,
+            417,
+            528
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 21,
+          "cols": 77,
+          "pitch_x": 3.67,
+          "pitch_y": 3.67,
+          "threshold": 0.396,
+          "uncertain": 321,
+          "fill": 0.532,
+          "grid_id": "quentel1544-lotz16b_19_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n20/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n20_b1",
+          "box": [
+            103,
+            64,
+            382,
+            529
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 33,
+          "cols": 55,
+          "pitch_x": 5.1,
+          "pitch_y": 5.1,
+          "threshold": 0.361,
+          "uncertain": 492,
+          "fill": 0.585,
+          "grid_id": "quentel1544-lotz16b_20_p1"
+        },
+        {
+          "name": "n20_b2",
+          "box": [
+            103,
+            64,
+            382,
+            529
+          ],
+          "angle": 0.49999999999998934,
+          "rows": 54,
+          "cols": 54,
+          "pitch_x": 5.1,
+          "pitch_y": 5.1,
+          "threshold": 0.361,
+          "uncertain": 537,
+          "fill": 0.453,
+          "grid_id": "quentel1544-lotz16b_20_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n21/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n21_b1",
+          "box": [
+            155,
+            65,
+            377,
+            524
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 18,
+          "cols": 15,
+          "pitch_x": 14.91,
+          "pitch_y": 14.91,
+          "threshold": 0.58,
+          "uncertain": 117,
+          "fill": 0.53,
+          "grid_id": "quentel1544-lotz16b_21_p1"
+        },
+        {
+          "name": "n21_b2",
+          "box": [
+            155,
+            65,
+            377,
+            524
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 7,
+          "cols": 15,
+          "pitch_x": 14.91,
+          "pitch_y": 14.91,
+          "threshold": 0.58,
+          "uncertain": 59,
+          "fill": 0.333,
+          "grid_id": "quentel1544-lotz16b_21_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n22/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        485,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            87,
+            79,
+            376,
+            518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 34,
+          "cols": 35,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.635,
+          "uncertain": 398,
+          "fill": 0.459,
+          "grid_id": "quentel1544-lotz16b_22_p1"
+        },
+        {
+          "name": "n22_b2",
+          "box": [
+            87,
+            79,
+            376,
+            518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 7,
+          "cols": 35,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.635,
+          "uncertain": 100,
+          "fill": 0.506,
+          "grid_id": "quentel1544-lotz16b_22_p2"
+        },
+        {
+          "name": "n22_b3",
+          "box": [
+            87,
+            79,
+            376,
+            518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 12,
+          "cols": 37,
+          "pitch_x": 7.89,
+          "pitch_y": 7.89,
+          "threshold": 0.635,
+          "uncertain": 177,
+          "fill": 0.381,
+          "grid_id": "quentel1544-lotz16b_22_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n23/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n23_b1",
+          "box": [
+            134,
+            76,
+            418,
+            539
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 32,
+          "cols": 18,
+          "pitch_x": 14.46,
+          "pitch_y": 14.46,
+          "threshold": 0.588,
+          "uncertain": 196,
+          "fill": 0.358
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n23_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.314,
+            "uncertain": 1698,
+            "fill": 0.362,
+            "grid_id": "quentel1544-lotz16b_23_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n24/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        478,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n24_b1",
+          "box": [
+            95,
+            65,
+            374,
+            522
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 41,
+          "cols": 22,
+          "pitch_x": 11.39,
+          "pitch_y": 11.39,
+          "threshold": 0.525,
+          "uncertain": 206,
+          "fill": 0.213
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n24_d1",
+            "box": [
+              0,
+              0,
+              478,
+              625
+            ],
+            "angle": 0.0,
+            "rows": 157,
+            "cols": 120,
+            "pitch_x": 3.98,
+            "pitch_y": 3.98,
+            "threshold": 0.294,
+            "uncertain": 1549,
+            "fill": 0.36,
+            "grid_id": "quentel1544-lotz16b_24_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n25/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n25_b1",
+          "box": [
+            121,
+            67,
+            408,
+            531
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 37,
+          "cols": 20,
+          "pitch_x": 12.76,
+          "pitch_y": 12.76,
+          "threshold": 0.616,
+          "uncertain": 311,
+          "fill": 0.295
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n25_d1",
+            "box": [
+              0,
+              0,
+              506,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.22,
+            "pitch_y": 4.22,
+            "threshold": 0.294,
+            "uncertain": 1469,
+            "fill": 0.381,
+            "grid_id": "quentel1544-lotz16b_25_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n26/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        493,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n26_b1",
+          "box": [
+            107,
+            54,
+            391,
+            521
+          ],
+          "angle": -0.800000000000006,
+          "rows": 24,
+          "cols": 13,
+          "pitch_x": 20.17,
+          "pitch_y": 20.17,
+          "threshold": 0.533,
+          "uncertain": 89,
+          "fill": 0.237
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n26_d1",
+            "box": [
+              0,
+              0,
+              493,
+              625
+            ],
+            "angle": 0.0,
+            "rows": 153,
+            "cols": 120,
+            "pitch_x": 4.11,
+            "pitch_y": 4.11,
+            "threshold": 0.31,
+            "uncertain": 1530,
+            "fill": 0.36,
+            "grid_id": "quentel1544-lotz16b_26_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n27/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        516,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n27_b1",
+          "box": [
+            132,
+            60,
+            419,
+            534
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 30,
+          "cols": 16,
+          "pitch_x": 15.92,
+          "pitch_y": 15.92,
+          "threshold": 0.596,
+          "uncertain": 156,
+          "fill": 0.271
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n27_d1",
+            "box": [
+              0,
+              0,
+              516,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 146,
+            "cols": 120,
+            "pitch_x": 4.3,
+            "pitch_y": 4.3,
+            "threshold": 0.306,
+            "uncertain": 1763,
+            "fill": 0.351,
+            "grid_id": "quentel1544-lotz16b_27_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n28/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n28_b1",
+          "box": [
+            88,
+            53,
+            389,
+            501
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 33,
+          "cols": 22,
+          "pitch_x": 13.51,
+          "pitch_y": 13.51,
+          "threshold": 0.651,
+          "uncertain": 266,
+          "fill": 0.561
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n28_d1",
+            "box": [
+              0,
+              0,
+              497,
+              625
+            ],
+            "angle": 0.0,
+            "rows": 151,
+            "cols": 120,
+            "pitch_x": 4.14,
+            "pitch_y": 4.14,
+            "threshold": 0.282,
+            "uncertain": 1264,
+            "fill": 0.344,
+            "grid_id": "quentel1544-lotz16b_28_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n29/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n29_b1",
+          "box": [
+            135,
+            57,
+            435,
+            503
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 56,
+          "cols": 36,
+          "pitch_x": 7.91,
+          "pitch_y": 7.91,
+          "threshold": 0.655,
+          "uncertain": 528,
+          "fill": 0.53
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n29_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.314,
+            "uncertain": 1285,
+            "fill": 0.366,
+            "grid_id": "quentel1544-lotz16b_29_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n30/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n30_b1",
+          "box": [
+            96,
+            65,
+            388,
+            504
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 40,
+          "cols": 27,
+          "pitch_x": 10.63,
+          "pitch_y": 10.63,
+          "threshold": 0.647,
+          "uncertain": 310,
+          "fill": 0.501
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n30_d1",
+            "box": [
+              0,
+              0,
+              508,
+              625
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.306,
+            "uncertain": 1279,
+            "fill": 0.357,
+            "grid_id": "quentel1544-lotz16b_30_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n31/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n31_b1",
+          "box": [
+            135,
+            64,
+            433,
+            509
+          ],
+          "angle": -0.9500000000000055,
+          "rows": 41,
+          "cols": 27,
+          "pitch_x": 10.71,
+          "pitch_y": 10.71,
+          "threshold": 0.659,
+          "uncertain": 368,
+          "fill": 0.554
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n31_d1",
+            "box": [
+              0,
+              0,
+              500,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 150,
+            "cols": 120,
+            "pitch_x": 4.17,
+            "pitch_y": 4.17,
+            "threshold": 0.325,
+            "uncertain": 1310,
+            "fill": 0.341,
+            "grid_id": "quentel1544-lotz16b_31_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n32/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n32_b1",
+          "box": [
+            106,
+            60,
+            396,
+            490
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 42,
+          "cols": 28,
+          "pitch_x": 10.08,
+          "pitch_y": 10.08,
+          "threshold": 0.702,
+          "uncertain": 483,
+          "fill": 0.564
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n32_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.298,
+            "uncertain": 1483,
+            "fill": 0.345,
+            "grid_id": "quentel1544-lotz16b_32_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n33/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        498,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n33_b1",
+          "box": [
+            129,
+            63,
+            422,
+            507
+          ],
+          "angle": -0.40000000000000746,
+          "rows": 21,
+          "cols": 14,
+          "pitch_x": 21.51,
+          "pitch_y": 21.51,
+          "threshold": 0.671,
+          "uncertain": 123,
+          "fill": 0.524
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n33_d1",
+            "box": [
+              0,
+              0,
+              489,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 154,
+            "cols": 120,
+            "pitch_x": 4.08,
+            "pitch_y": 4.08,
+            "threshold": 0.337,
+            "uncertain": 1106,
+            "fill": 0.329,
+            "grid_id": "quentel1544-lotz16b_33_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n34/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n34_b1",
+          "box": [
+            108,
+            64,
+            395,
+            501
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 36,
+          "cols": 24,
+          "pitch_x": 11.78,
+          "pitch_y": 11.78,
+          "threshold": 0.678,
+          "uncertain": 239,
+          "fill": 0.53
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n34_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.31,
+            "uncertain": 1326,
+            "fill": 0.35,
+            "grid_id": "quentel1544-lotz16b_34_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n35/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        493,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n35_b1",
+          "box": [
+            120,
+            59,
+            414,
+            501
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 35,
+          "cols": 23,
+          "pitch_x": 12.26,
+          "pitch_y": 12.26,
+          "threshold": 0.565,
+          "uncertain": 196,
+          "fill": 0.507
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n35_d1",
+            "box": [
+              0,
+              0,
+              487,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 154,
+            "cols": 120,
+            "pitch_x": 4.06,
+            "pitch_y": 4.06,
+            "threshold": 0.329,
+            "uncertain": 1214,
+            "fill": 0.364,
+            "grid_id": "quentel1544-lotz16b_35_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n36/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n36_d1",
+            "box": [
+              0,
+              0,
+              508,
+              625
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.294,
+            "uncertain": 1242,
+            "fill": 0.372,
+            "grid_id": "quentel1544-lotz16b_36_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n37/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        493,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n37_b1",
+          "box": [
+            113,
+            68,
+            413,
+            515
+          ],
+          "angle": -1.100000000000005,
+          "rows": 30,
+          "cols": 20,
+          "pitch_x": 14.6,
+          "pitch_y": 14.6,
+          "threshold": 0.525,
+          "uncertain": 157,
+          "fill": 0.453
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n37_d1",
+            "box": [
+              0,
+              0,
+              491,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 153,
+            "cols": 120,
+            "pitch_x": 4.09,
+            "pitch_y": 4.09,
+            "threshold": 0.318,
+            "uncertain": 1457,
+            "fill": 0.359,
+            "grid_id": "quentel1544-lotz16b_37_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n38/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            109,
+            64,
+            384,
+            464
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 86,
+          "cols": 57,
+          "pitch_x": 4.65,
+          "pitch_y": 4.65,
+          "threshold": 0.439,
+          "uncertain": 571,
+          "fill": 0.445
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n38_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.278,
+            "uncertain": 1892,
+            "fill": 0.359,
+            "grid_id": "quentel1544-lotz16b_38_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n39/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        476,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n39_b1",
+          "box": [
+            124,
+            64,
+            415,
+            505
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 89,
+          "cols": 61,
+          "pitch_x": 4.69,
+          "pitch_y": 4.69,
+          "threshold": 0.439,
+          "uncertain": 197,
+          "fill": 0.467,
+          "grid_id": "quentel1544-lotz16b_39_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n40/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n40_b1",
+          "box": [
+            102,
+            67,
+            393,
+            502
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 86,
+          "cols": 61,
+          "pitch_x": 4.69,
+          "pitch_y": 4.69,
+          "threshold": 0.431,
+          "uncertain": 109,
+          "fill": 0.355,
+          "grid_id": "quentel1544-lotz16b_40_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n41/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n41_b1",
+          "box": [
+            128,
+            68,
+            422,
+            504
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 89,
+          "cols": 61,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.447,
+          "uncertain": 102,
+          "fill": 0.479,
+          "grid_id": "quentel1544-lotz16b_41_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n42/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            108,
+            71,
+            397,
+            501
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 34,
+          "cols": 59,
+          "pitch_x": 4.71,
+          "pitch_y": 4.71,
+          "threshold": 0.455,
+          "uncertain": 53,
+          "fill": 0.496,
+          "grid_id": "quentel1544-lotz16b_42_p1"
+        },
+        {
+          "name": "n42_b2",
+          "box": [
+            108,
+            71,
+            397,
+            501
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 55,
+          "cols": 60,
+          "pitch_x": 4.71,
+          "pitch_y": 4.71,
+          "threshold": 0.455,
+          "uncertain": 54,
+          "fill": 0.409,
+          "grid_id": "quentel1544-lotz16b_42_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n43/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n43_b1",
+          "box": [
+            122,
+            69,
+            416,
+            508
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 27,
+          "cols": 62,
+          "pitch_x": 4.68,
+          "pitch_y": 4.68,
+          "threshold": 0.431,
+          "uncertain": 12,
+          "fill": 0.307,
+          "grid_id": "quentel1544-lotz16b_43_p1"
+        },
+        {
+          "name": "n43_b2",
+          "box": [
+            122,
+            69,
+            416,
+            508
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 19,
+          "cols": 62,
+          "pitch_x": 4.68,
+          "pitch_y": 4.68,
+          "threshold": 0.431,
+          "uncertain": 15,
+          "fill": 0.34,
+          "grid_id": "quentel1544-lotz16b_43_p2"
+        },
+        {
+          "name": "n43_b3",
+          "box": [
+            122,
+            69,
+            416,
+            508
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 20,
+          "cols": 62,
+          "pitch_x": 4.68,
+          "pitch_y": 4.68,
+          "threshold": 0.431,
+          "uncertain": 168,
+          "fill": 0.49,
+          "grid_id": "quentel1544-lotz16b_43_p3"
+        },
+        {
+          "name": "n43_b4",
+          "box": [
+            122,
+            69,
+            416,
+            508
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 15,
+          "cols": 62,
+          "pitch_x": 4.68,
+          "pitch_y": 4.68,
+          "threshold": 0.431,
+          "uncertain": 112,
+          "fill": 0.478,
+          "grid_id": "quentel1544-lotz16b_43_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n44/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n44_b1",
+          "box": [
+            105,
+            65,
+            393,
+            498
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 10,
+          "cols": 62,
+          "pitch_x": 4.65,
+          "pitch_y": 4.65,
+          "threshold": 0.431,
+          "uncertain": 77,
+          "fill": 0.418,
+          "grid_id": "quentel1544-lotz16b_44_p1"
+        },
+        {
+          "name": "n44_b2",
+          "box": [
+            105,
+            65,
+            393,
+            498
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 17,
+          "cols": 60,
+          "pitch_x": 4.65,
+          "pitch_y": 4.65,
+          "threshold": 0.431,
+          "uncertain": 104,
+          "fill": 0.405,
+          "grid_id": "quentel1544-lotz16b_44_p2"
+        },
+        {
+          "name": "n44_b3",
+          "box": [
+            105,
+            65,
+            393,
+            498
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 29,
+          "cols": 60,
+          "pitch_x": 4.65,
+          "pitch_y": 4.65,
+          "threshold": 0.431,
+          "uncertain": 13,
+          "fill": 0.38,
+          "grid_id": "quentel1544-lotz16b_44_p3"
+        },
+        {
+          "name": "n44_b4",
+          "box": [
+            105,
+            65,
+            393,
+            498
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 27,
+          "cols": 60,
+          "pitch_x": 4.65,
+          "pitch_y": 4.65,
+          "threshold": 0.431,
+          "uncertain": 8,
+          "fill": 0.401,
+          "grid_id": "quentel1544-lotz16b_44_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n45/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n45_b1",
+          "box": [
+            126,
+            64,
+            419,
+            504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 11,
+          "cols": 62,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 42,
+          "fill": 0.381,
+          "grid_id": "quentel1544-lotz16b_45_p1"
+        },
+        {
+          "name": "n45_b2",
+          "box": [
+            126,
+            64,
+            419,
+            504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 13,
+          "cols": 61,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 215,
+          "fill": 0.445,
+          "grid_id": "quentel1544-lotz16b_45_p2"
+        },
+        {
+          "name": "n45_b3",
+          "box": [
+            126,
+            64,
+            419,
+            504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 10,
+          "cols": 60,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 2,
+          "fill": 0.435,
+          "grid_id": "quentel1544-lotz16b_45_p3"
+        },
+        {
+          "name": "n45_b4",
+          "box": [
+            126,
+            64,
+            419,
+            504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 21,
+          "cols": 60,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 72,
+          "fill": 0.425,
+          "grid_id": "quentel1544-lotz16b_45_p4"
+        },
+        {
+          "name": "n45_b5",
+          "box": [
+            126,
+            64,
+            419,
+            504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 24,
+          "cols": 61,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 75,
+          "fill": 0.46,
+          "grid_id": "quentel1544-lotz16b_45_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n46/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n46_b1",
+          "box": [
+            103,
+            65,
+            380,
+            524
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 37,
+          "cols": 22,
+          "pitch_x": 12.39,
+          "pitch_y": 12.39,
+          "threshold": 0.349,
+          "uncertain": 308,
+          "fill": 0.545,
+          "grid_id": "quentel1544-lotz16b_46_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n47/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n47_b1",
+          "box": [
+            133,
+            70,
+            411,
+            529
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 25,
+          "cols": 49,
+          "pitch_x": 5.72,
+          "pitch_y": 5.72,
+          "threshold": 0.373,
+          "uncertain": 244,
+          "fill": 0.683,
+          "grid_id": "quentel1544-lotz16b_47_p1"
+        },
+        {
+          "name": "n47_b2",
+          "box": [
+            133,
+            70,
+            411,
+            529
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 54,
+          "cols": 48,
+          "pitch_x": 5.72,
+          "pitch_y": 5.72,
+          "threshold": 0.373,
+          "uncertain": 561,
+          "fill": 0.521,
+          "grid_id": "quentel1544-lotz16b_47_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n48/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n48_b1",
+          "box": [
+            107,
+            62,
+            383,
+            520
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 61,
+          "cols": 74,
+          "pitch_x": 3.62,
+          "pitch_y": 3.62,
+          "threshold": 0.427,
+          "uncertain": 894,
+          "fill": 0.271,
+          "grid_id": "quentel1544-lotz16b_48_p1"
+        },
+        {
+          "name": "n48_b2",
+          "box": [
+            107,
+            62,
+            383,
+            520
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 58,
+          "cols": 75,
+          "pitch_x": 3.62,
+          "pitch_y": 3.62,
+          "threshold": 0.427,
+          "uncertain": 678,
+          "fill": 0.314,
+          "grid_id": "quentel1544-lotz16b_48_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n49/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n49_b1",
+          "box": [
+            131,
+            67,
+            415,
+            528
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 38,
+          "cols": 24,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.333,
+          "uncertain": 398,
+          "fill": 0.469,
+          "grid_id": "quentel1544-lotz16b_49_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n50/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n50_b1",
+          "box": [
+            99,
+            66,
+            378,
+            521
+          ],
+          "angle": 0.599999999999989,
+          "rows": 36,
+          "cols": 36,
+          "pitch_x": 7.58,
+          "pitch_y": 7.58,
+          "threshold": 0.349,
+          "uncertain": 523,
+          "fill": 0.374,
+          "grid_id": "quentel1544-lotz16b_50_p1"
+        },
+        {
+          "name": "n50_b2",
+          "box": [
+            99,
+            66,
+            378,
+            521
+          ],
+          "angle": 0.599999999999989,
+          "rows": 22,
+          "cols": 36,
+          "pitch_x": 7.58,
+          "pitch_y": 7.58,
+          "threshold": 0.349,
+          "uncertain": 346,
+          "fill": 0.42,
+          "grid_id": "quentel1544-lotz16b_50_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n51/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        482,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n51_b1",
+          "box": [
+            135,
+            59,
+            413,
+            521
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 44,
+          "cols": 30,
+          "pitch_x": 9.2,
+          "pitch_y": 9.2,
+          "threshold": 0.341,
+          "uncertain": 395,
+          "fill": 0.548,
+          "grid_id": "quentel1544-lotz16b_51_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n52/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n52_b1",
+          "box": [
+            95,
+            70,
+            376,
+            524
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 41,
+          "cols": 26,
+          "pitch_x": 10.99,
+          "pitch_y": 10.99,
+          "threshold": 0.361,
+          "uncertain": 180,
+          "fill": 0.489,
+          "grid_id": "quentel1544-lotz16b_52_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n53/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        468,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n53_b1",
+          "box": [
+            129,
+            68,
+            411,
+            527
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 36,
+          "cols": 23,
+          "pitch_x": 12.54,
+          "pitch_y": 12.54,
+          "threshold": 0.588,
+          "uncertain": 292,
+          "fill": 0.68,
+          "grid_id": "quentel1544-lotz16b_53_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n54/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n55/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n55_b1",
+          "box": [
+            123,
+            66,
+            403,
+            524
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 60,
+          "cols": 53,
+          "pitch_x": 5.14,
+          "pitch_y": 5.14,
+          "threshold": 0.369,
+          "uncertain": 913,
+          "fill": 0.419,
+          "grid_id": "quentel1544-lotz16b_55_p1"
+        },
+        {
+          "name": "n55_b2",
+          "box": [
+            123,
+            66,
+            403,
+            524
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 27,
+          "cols": 55,
+          "pitch_x": 5.14,
+          "pitch_y": 5.14,
+          "threshold": 0.369,
+          "uncertain": 574,
+          "fill": 0.362,
+          "grid_id": "quentel1544-lotz16b_55_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n56",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n56/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n56_b1",
+          "box": [
+            104,
+            67,
+            383,
+            525
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 75,
+          "cols": 68,
+          "pitch_x": 4.15,
+          "pitch_y": 4.15,
+          "threshold": 0.4,
+          "uncertain": 952,
+          "fill": 0.482,
+          "grid_id": "quentel1544-lotz16b_56_p1"
+        },
+        {
+          "name": "n56_b2",
+          "box": [
+            104,
+            67,
+            383,
+            525
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 38,
+          "cols": 69,
+          "pitch_x": 4.15,
+          "pitch_y": 4.15,
+          "threshold": 0.4,
+          "uncertain": 577,
+          "fill": 0.305,
+          "grid_id": "quentel1544-lotz16b_56_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n57",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n57/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n58",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n58/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n58_b1",
+          "box": [
+            94,
+            63,
+            366,
+            528
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 43,
+          "cols": 28,
+          "pitch_x": 9.63,
+          "pitch_y": 9.63,
+          "threshold": 0.353,
+          "uncertain": 431,
+          "fill": 0.421,
+          "grid_id": "quentel1544-lotz16b_58_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n59",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n59/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        493,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n59_b1",
+          "box": [
+            133,
+            63,
+            414,
+            532
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 103,
+          "cols": 67,
+          "pitch_x": 4.29,
+          "pitch_y": 4.29,
+          "threshold": 0.38,
+          "uncertain": 1303,
+          "fill": 0.502,
+          "grid_id": "quentel1544-lotz16b_59_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n60",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n60/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n60_b1",
+          "box": [
+            90,
+            73,
+            374,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 88,
+          "cols": 56,
+          "pitch_x": 5.03,
+          "pitch_y": 5.03,
+          "threshold": 0.369,
+          "uncertain": 1134,
+          "fill": 0.578,
+          "grid_id": "quentel1544-lotz16b_60_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n61",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n61/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n61_b1",
+          "box": [
+            134,
+            67,
+            414,
+            523
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 59,
+          "cols": 37,
+          "pitch_x": 7.67,
+          "pitch_y": 7.67,
+          "threshold": 0.329,
+          "uncertain": 701,
+          "fill": 0.583,
+          "grid_id": "quentel1544-lotz16b_61_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n62",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n62/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n62_b1",
+          "box": [
+            99,
+            65,
+            375,
+            522
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 73,
+          "cols": 45,
+          "pitch_x": 6.24,
+          "pitch_y": 6.24,
+          "threshold": 0.353,
+          "uncertain": 865,
+          "fill": 0.552,
+          "grid_id": "quentel1544-lotz16b_62_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n63",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n63/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n63_b1",
+          "box": [
+            133,
+            66,
+            409,
+            287
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 10,
+          "cols": 15,
+          "pitch_x": 18.07,
+          "pitch_y": 18.07,
+          "threshold": 0.329,
+          "uncertain": 0,
+          "fill": 0.507,
+          "grid_id": "quentel1544-lotz16b_63_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n64",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n64/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n64_b1",
+          "box": [
+            100,
+            66,
+            377,
+            519
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 50,
+          "cols": 31,
+          "pitch_x": 9.0,
+          "pitch_y": 9.0,
+          "threshold": 0.337,
+          "uncertain": 642,
+          "fill": 0.51,
+          "grid_id": "quentel1544-lotz16b_64_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n65",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n65/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n65_b1",
+          "box": [
+            129,
+            64,
+            409,
+            523
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 6,
+          "cols": 34,
+          "pitch_x": 8.19,
+          "pitch_y": 8.19,
+          "threshold": 0.404,
+          "uncertain": 65,
+          "fill": 0.647,
+          "grid_id": "quentel1544-lotz16b_65_p1"
+        },
+        {
+          "name": "n65_b2",
+          "box": [
+            129,
+            64,
+            409,
+            523
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 48,
+          "cols": 34,
+          "pitch_x": 8.19,
+          "pitch_y": 8.19,
+          "threshold": 0.404,
+          "uncertain": 514,
+          "fill": 0.667,
+          "grid_id": "quentel1544-lotz16b_65_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n66",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n66/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n66_b1",
+          "box": [
+            97,
+            62,
+            378,
+            522
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 6,
+          "cols": 40,
+          "pitch_x": 6.74,
+          "pitch_y": 6.74,
+          "threshold": 0.345,
+          "uncertain": 56,
+          "fill": 0.454,
+          "grid_id": "quentel1544-lotz16b_66_p1"
+        },
+        {
+          "name": "n66_b2",
+          "box": [
+            97,
+            62,
+            378,
+            522
+          ],
+          "angle": -0.6500000000000066,
+          "rows": 61,
+          "cols": 41,
+          "pitch_x": 6.74,
+          "pitch_y": 6.74,
+          "threshold": 0.345,
+          "uncertain": 595,
+          "fill": 0.383,
+          "grid_id": "quentel1544-lotz16b_66_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n67",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n67/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n67_b1",
+          "box": [
+            127,
+            65,
+            408,
+            521
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 47,
+          "cols": 67,
+          "pitch_x": 4.27,
+          "pitch_y": 4.27,
+          "threshold": 0.388,
+          "uncertain": 435,
+          "fill": 0.559,
+          "grid_id": "quentel1544-lotz16b_67_p1"
+        },
+        {
+          "name": "n67_b2",
+          "box": [
+            127,
+            65,
+            408,
+            521
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 32,
+          "cols": 67,
+          "pitch_x": 4.27,
+          "pitch_y": 4.27,
+          "threshold": 0.388,
+          "uncertain": 260,
+          "fill": 0.556,
+          "grid_id": "quentel1544-lotz16b_67_p2"
+        },
+        {
+          "name": "n67_b3",
+          "box": [
+            127,
+            65,
+            408,
+            521
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 32,
+          "cols": 67,
+          "pitch_x": 4.27,
+          "pitch_y": 4.27,
+          "threshold": 0.388,
+          "uncertain": 451,
+          "fill": 0.415,
+          "grid_id": "quentel1544-lotz16b_67_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n68",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n68/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n68_b1",
+          "box": [
+            93,
+            69,
+            372,
+            528
+          ],
+          "angle": 0.5499999999999892,
+          "rows": 72,
+          "cols": 45,
+          "pitch_x": 6.16,
+          "pitch_y": 6.16,
+          "threshold": 0.357,
+          "uncertain": 695,
+          "fill": 0.456,
+          "grid_id": "quentel1544-lotz16b_68_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n69",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n69/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n69_b1",
+          "box": [
+            130,
+            71,
+            415,
+            533
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 78,
+          "cols": 50,
+          "pitch_x": 5.72,
+          "pitch_y": 5.72,
+          "threshold": 0.369,
+          "uncertain": 913,
+          "fill": 0.439,
+          "grid_id": "quentel1544-lotz16b_69_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n70",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n70/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n70_b1",
+          "box": [
+            93,
+            70,
+            369,
+            532
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 19,
+          "cols": 69,
+          "pitch_x": 3.98,
+          "pitch_y": 3.98,
+          "threshold": 0.412,
+          "uncertain": 282,
+          "fill": 0.394,
+          "grid_id": "quentel1544-lotz16b_70_p1"
+        },
+        {
+          "name": "n70_b2",
+          "box": [
+            93,
+            70,
+            369,
+            532
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 29,
+          "cols": 69,
+          "pitch_x": 3.98,
+          "pitch_y": 3.98,
+          "threshold": 0.412,
+          "uncertain": 250,
+          "fill": 0.563,
+          "grid_id": "quentel1544-lotz16b_70_p2"
+        },
+        {
+          "name": "n70_b3",
+          "box": [
+            93,
+            70,
+            369,
+            532
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 26,
+          "cols": 68,
+          "pitch_x": 3.98,
+          "pitch_y": 3.98,
+          "threshold": 0.412,
+          "uncertain": 281,
+          "fill": 0.399,
+          "grid_id": "quentel1544-lotz16b_70_p3"
+        },
+        {
+          "name": "n70_b4",
+          "box": [
+            93,
+            70,
+            369,
+            532
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 24,
+          "cols": 68,
+          "pitch_x": 3.98,
+          "pitch_y": 3.98,
+          "threshold": 0.412,
+          "uncertain": 241,
+          "fill": 0.424,
+          "grid_id": "quentel1544-lotz16b_70_p4"
+        },
+        {
+          "name": "n70_b5",
+          "box": [
+            93,
+            70,
+            369,
+            532
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 17,
+          "cols": 68,
+          "pitch_x": 3.98,
+          "pitch_y": 3.98,
+          "threshold": 0.412,
+          "uncertain": 282,
+          "fill": 0.394,
+          "grid_id": "quentel1544-lotz16b_70_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n71",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n71/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n71_b1",
+          "box": [
+            121,
+            70,
+            402,
+            514
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 106,
+          "cols": 72,
+          "pitch_x": 4.02,
+          "pitch_y": 4.02,
+          "threshold": 0.412,
+          "uncertain": 761,
+          "fill": 0.548,
+          "grid_id": "quentel1544-lotz16b_71_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n72",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n72/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n72_b1",
+          "box": [
+            105,
+            71,
+            387,
+            530
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 99,
+          "cols": 60,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.349,
+          "uncertain": 1506,
+          "fill": 0.523,
+          "grid_id": "quentel1544-lotz16b_72_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n73",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n73/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n73_b1",
+          "box": [
+            115,
+            64,
+            405,
+            504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 86,
+          "cols": 62,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.431,
+          "uncertain": 123,
+          "fill": 0.434,
+          "grid_id": "quentel1544-lotz16b_73_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n74",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n74/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        500,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n74_b1",
+          "box": [
+            88,
+            62,
+            375,
+            501
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 7,
+          "cols": 59,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.416,
+          "uncertain": 6,
+          "fill": 0.278,
+          "grid_id": "quentel1544-lotz16b_74_p1"
+        },
+        {
+          "name": "n74_b2",
+          "box": [
+            88,
+            62,
+            375,
+            501
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 21,
+          "cols": 59,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.416,
+          "uncertain": 8,
+          "fill": 0.391,
+          "grid_id": "quentel1544-lotz16b_74_p2"
+        },
+        {
+          "name": "n74_b3",
+          "box": [
+            88,
+            62,
+            375,
+            501
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 13,
+          "cols": 59,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.416,
+          "uncertain": 125,
+          "fill": 0.514,
+          "grid_id": "quentel1544-lotz16b_74_p3"
+        },
+        {
+          "name": "n74_b4",
+          "box": [
+            88,
+            62,
+            375,
+            501
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 13,
+          "cols": 59,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.416,
+          "uncertain": 8,
+          "fill": 0.478,
+          "grid_id": "quentel1544-lotz16b_74_p4"
+        },
+        {
+          "name": "n74_b5",
+          "box": [
+            88,
+            62,
+            375,
+            501
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 19,
+          "cols": 59,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.416,
+          "uncertain": 197,
+          "fill": 0.489,
+          "grid_id": "quentel1544-lotz16b_74_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n75",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n75/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n75_b1",
+          "box": [
+            117,
+            67,
+            413,
+            497
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 31,
+          "cols": 61,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 62,
+          "fill": 0.396,
+          "grid_id": "quentel1544-lotz16b_75_p1"
+        },
+        {
+          "name": "n75_b2",
+          "box": [
+            117,
+            67,
+            413,
+            497
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 56,
+          "cols": 62,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.435,
+          "uncertain": 156,
+          "fill": 0.424,
+          "grid_id": "quentel1544-lotz16b_75_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n76",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n76/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        473,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n76_b1",
+          "box": [
+            52,
+            69,
+            347,
+            510
+          ],
+          "angle": 0.599999999999989,
+          "rows": 19,
+          "cols": 60,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.424,
+          "uncertain": 17,
+          "fill": 0.341,
+          "grid_id": "quentel1544-lotz16b_76_p1"
+        },
+        {
+          "name": "n76_b2",
+          "box": [
+            52,
+            69,
+            347,
+            510
+          ],
+          "angle": 0.599999999999989,
+          "rows": 29,
+          "cols": 60,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.424,
+          "uncertain": 41,
+          "fill": 0.449,
+          "grid_id": "quentel1544-lotz16b_76_p2"
+        },
+        {
+          "name": "n76_b3",
+          "box": [
+            52,
+            69,
+            347,
+            510
+          ],
+          "angle": 0.599999999999989,
+          "rows": 14,
+          "cols": 61,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.424,
+          "uncertain": 24,
+          "fill": 0.385,
+          "grid_id": "quentel1544-lotz16b_76_p3"
+        },
+        {
+          "name": "n76_b4",
+          "box": [
+            52,
+            69,
+            347,
+            510
+          ],
+          "angle": 0.599999999999989,
+          "rows": 12,
+          "cols": 61,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.424,
+          "uncertain": 69,
+          "fill": 0.281,
+          "grid_id": "quentel1544-lotz16b_76_p4"
+        },
+        {
+          "name": "n76_b5",
+          "box": [
+            52,
+            69,
+            347,
+            510
+          ],
+          "angle": 0.599999999999989,
+          "rows": 9,
+          "cols": 60,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.424,
+          "uncertain": 93,
+          "fill": 0.485,
+          "grid_id": "quentel1544-lotz16b_76_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n77",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n77/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        454,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n77_b1",
+          "box": [
+            93,
+            94,
+            367,
+            513
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 39,
+          "cols": 61,
+          "pitch_x": 4.47,
+          "pitch_y": 4.47,
+          "threshold": 0.345,
+          "uncertain": 111,
+          "fill": 0.344,
+          "grid_id": "quentel1544-lotz16b_77_p1"
+        },
+        {
+          "name": "n77_b2",
+          "box": [
+            93,
+            94,
+            367,
+            513
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 34,
+          "cols": 59,
+          "pitch_x": 4.47,
+          "pitch_y": 4.47,
+          "threshold": 0.345,
+          "uncertain": 65,
+          "fill": 0.45,
+          "grid_id": "quentel1544-lotz16b_77_p2"
+        },
+        {
+          "name": "n77_b3",
+          "box": [
+            93,
+            94,
+            367,
+            513
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 18,
+          "cols": 59,
+          "pitch_x": 4.47,
+          "pitch_y": 4.47,
+          "threshold": 0.345,
+          "uncertain": 58,
+          "fill": 0.46,
+          "grid_id": "quentel1544-lotz16b_77_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n78",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n78/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n78_b1",
+          "box": [
+            87,
+            69,
+            383,
+            512
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 10,
+          "cols": 62,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.412,
+          "uncertain": 21,
+          "fill": 0.395,
+          "grid_id": "quentel1544-lotz16b_78_p1"
+        },
+        {
+          "name": "n78_b2",
+          "box": [
+            87,
+            69,
+            383,
+            512
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 21,
+          "cols": 62,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.412,
+          "uncertain": 79,
+          "fill": 0.373,
+          "grid_id": "quentel1544-lotz16b_78_p2"
+        },
+        {
+          "name": "n78_b3",
+          "box": [
+            87,
+            69,
+            383,
+            512
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 23,
+          "cols": 62,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.412,
+          "uncertain": 55,
+          "fill": 0.419,
+          "grid_id": "quentel1544-lotz16b_78_p3"
+        },
+        {
+          "name": "n78_b4",
+          "box": [
+            87,
+            69,
+            383,
+            512
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 32,
+          "cols": 63,
+          "pitch_x": 4.74,
+          "pitch_y": 4.74,
+          "threshold": 0.412,
+          "uncertain": 63,
+          "fill": 0.415,
+          "grid_id": "quentel1544-lotz16b_78_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n79",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n79/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n79_b1",
+          "box": [
+            115,
+            70,
+            407,
+            512
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 88,
+          "cols": 61,
+          "pitch_x": 4.73,
+          "pitch_y": 4.73,
+          "threshold": 0.404,
+          "uncertain": 299,
+          "fill": 0.365
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n79_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.278,
+            "uncertain": 2193,
+            "fill": 0.393,
+            "grid_id": "quentel1544-lotz16b_79_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n80",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n80/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        487,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n80_b1",
+          "box": [
+            71,
+            65,
+            368,
+            511
+          ],
+          "angle": 0.3499999999999899,
+          "rows": 91,
+          "cols": 61,
+          "pitch_x": 4.79,
+          "pitch_y": 4.79,
+          "threshold": 0.42,
+          "uncertain": 155,
+          "fill": 0.296,
+          "grid_id": "quentel1544-lotz16b_80_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n81",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n81/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        490,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n81_b1",
+          "box": [
+            104,
+            67,
+            401,
+            513
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 31,
+          "cols": 61,
+          "pitch_x": 4.75,
+          "pitch_y": 4.75,
+          "threshold": 0.416,
+          "uncertain": 136,
+          "fill": 0.398,
+          "grid_id": "quentel1544-lotz16b_81_p1"
+        },
+        {
+          "name": "n81_b2",
+          "box": [
+            104,
+            67,
+            401,
+            513
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 27,
+          "cols": 61,
+          "pitch_x": 4.75,
+          "pitch_y": 4.75,
+          "threshold": 0.416,
+          "uncertain": 40,
+          "fill": 0.389,
+          "grid_id": "quentel1544-lotz16b_81_p2"
+        },
+        {
+          "name": "n81_b3",
+          "box": [
+            104,
+            67,
+            401,
+            513
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 30,
+          "cols": 60,
+          "pitch_x": 4.75,
+          "pitch_y": 4.75,
+          "threshold": 0.416,
+          "uncertain": 73,
+          "fill": 0.405,
+          "grid_id": "quentel1544-lotz16b_81_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n82",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n82/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n82_b1",
+          "box": [
+            94,
+            69,
+            385,
+            501
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 87,
+          "cols": 58,
+          "pitch_x": 4.81,
+          "pitch_y": 4.81,
+          "threshold": 0.424,
+          "uncertain": 192,
+          "fill": 0.417,
+          "grid_id": "quentel1544-lotz16b_82_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n83",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n83/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n83_b1",
+          "box": [
+            105,
+            61,
+            397,
+            502
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 86,
+          "cols": 60,
+          "pitch_x": 4.67,
+          "pitch_y": 4.67,
+          "threshold": 0.443,
+          "uncertain": 16,
+          "fill": 0.494,
+          "grid_id": "quentel1544-lotz16b_83_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n84",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n84/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        486,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n84_b1",
+          "box": [
+            73,
+            70,
+            364,
+            513
+          ],
+          "angle": 0.4499999999999895,
+          "rows": 59,
+          "cols": 37,
+          "pitch_x": 7.61,
+          "pitch_y": 7.61,
+          "threshold": 0.537,
+          "uncertain": 268,
+          "fill": 0.427
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n84_d1",
+            "box": [
+              2,
+              0,
+              486,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 155,
+            "cols": 120,
+            "pitch_x": 4.03,
+            "pitch_y": 4.03,
+            "threshold": 0.337,
+            "uncertain": 1092,
+            "fill": 0.324,
+            "grid_id": "quentel1544-lotz16b_84_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n85",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n85/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        501,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n85_b1",
+          "box": [
+            105,
+            67,
+            399,
+            506
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 43,
+          "cols": 29,
+          "pitch_x": 10.05,
+          "pitch_y": 10.05,
+          "threshold": 0.49,
+          "uncertain": 348,
+          "fill": 0.512
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n85_d1",
+            "box": [
+              0,
+              0,
+              501,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 150,
+            "cols": 120,
+            "pitch_x": 4.17,
+            "pitch_y": 4.17,
+            "threshold": 0.322,
+            "uncertain": 1371,
+            "fill": 0.367,
+            "grid_id": "quentel1544-lotz16b_85_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n86",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n86/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        497,
+        625
+      ],
+      "candidates": [
+        {
+          "name": "n86_b1",
+          "box": [
+            109,
+            62,
+            336,
+            521
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 9,
+          "cols": 22,
+          "pitch_x": 9.88,
+          "pitch_y": 9.88,
+          "threshold": 0.608,
+          "uncertain": 47,
+          "fill": 0.328,
+          "grid_id": "quentel1544-lotz16b_86_p1"
+        },
+        {
+          "name": "n86_b2",
+          "box": [
+            109,
+            62,
+            336,
+            521
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 7,
+          "cols": 21,
+          "pitch_x": 9.88,
+          "pitch_y": 9.88,
+          "threshold": 0.608,
+          "uncertain": 55,
+          "fill": 0.49,
+          "grid_id": "quentel1544-lotz16b_86_p2"
+        },
+        {
+          "name": "n86_b3",
+          "box": [
+            109,
+            62,
+            336,
+            521
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 10,
+          "cols": 21,
+          "pitch_x": 9.88,
+          "pitch_y": 9.88,
+          "threshold": 0.608,
+          "uncertain": 70,
+          "fill": 0.39,
+          "grid_id": "quentel1544-lotz16b_86_p3"
+        },
+        {
+          "name": "n86_b4",
+          "box": [
+            109,
+            62,
+            336,
+            521
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 8,
+          "cols": 21,
+          "pitch_x": 9.88,
+          "pitch_y": 9.88,
+          "threshold": 0.608,
+          "uncertain": 66,
+          "fill": 0.47,
+          "grid_id": "quentel1544-lotz16b_86_p4"
+        },
+        {
+          "name": "n86_b5",
+          "box": [
+            109,
+            62,
+            336,
+            521
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 7,
+          "cols": 22,
+          "pitch_x": 9.88,
+          "pitch_y": 9.88,
+          "threshold": 0.608,
+          "uncertain": 45,
+          "fill": 0.286,
+          "grid_id": "quentel1544-lotz16b_86_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n87",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n87/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n87_b1",
+          "box": [
+            140,
+            66,
+            370,
+            524
+          ],
+          "angle": -1.2500000000000044,
+          "rows": 6,
+          "cols": 20,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.647,
+          "uncertain": 45,
+          "fill": 0.475,
+          "grid_id": "quentel1544-lotz16b_87_p1"
+        },
+        {
+          "name": "n87_b2",
+          "box": [
+            140,
+            66,
+            370,
+            524
+          ],
+          "angle": -1.2500000000000044,
+          "rows": 4,
+          "cols": 19,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.647,
+          "uncertain": 24,
+          "fill": 0.487,
+          "grid_id": "quentel1544-lotz16b_87_p2"
+        },
+        {
+          "name": "n87_b3",
+          "box": [
+            140,
+            66,
+            370,
+            524
+          ],
+          "angle": -1.2500000000000044,
+          "rows": 7,
+          "cols": 19,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.647,
+          "uncertain": 50,
+          "fill": 0.624,
+          "grid_id": "quentel1544-lotz16b_87_p3"
+        },
+        {
+          "name": "n87_b4",
+          "box": [
+            140,
+            66,
+            370,
+            524
+          ],
+          "angle": -1.2500000000000044,
+          "rows": 8,
+          "cols": 20,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.647,
+          "uncertain": 37,
+          "fill": 0.469,
+          "grid_id": "quentel1544-lotz16b_87_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n88",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n88/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n88_b1",
+          "box": [
+            88,
+            61,
+            371,
+            516
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 17,
+          "cols": 14,
+          "pitch_x": 20.33,
+          "pitch_y": 20.33,
+          "threshold": 0.463,
+          "uncertain": 95,
+          "fill": 0.429,
+          "grid_id": "quentel1544-lotz16b_88_p1"
+        },
+        {
+          "name": "n88_b2",
+          "box": [
+            88,
+            61,
+            371,
+            516
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 7,
+          "pitch_x": 20.33,
+          "pitch_y": 20.33,
+          "threshold": 0.463,
+          "uncertain": 2,
+          "fill": 0.036,
+          "grid_id": "quentel1544-lotz16b_88_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n89",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n89/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n89_b1",
+          "box": [
+            111,
+            71,
+            393,
+            518
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 22,
+          "cols": 16,
+          "pitch_x": 17.73,
+          "pitch_y": 17.73,
+          "threshold": 0.514,
+          "uncertain": 61,
+          "fill": 0.472,
+          "grid_id": "quentel1544-lotz16b_89_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n90",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n90/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n90_b1",
+          "box": [
+            83,
+            73,
+            369,
+            524
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 38,
+          "cols": 23,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.506,
+          "uncertain": 205,
+          "fill": 0.429,
+          "grid_id": "quentel1544-lotz16b_90_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n91",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n91/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n91_b1",
+          "box": [
+            112,
+            65,
+            392,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 18,
+          "pitch_x": 15.75,
+          "pitch_y": 15.75,
+          "threshold": 0.51,
+          "uncertain": 36,
+          "fill": 0.333,
+          "grid_id": "quentel1544-lotz16b_91_p1"
+        },
+        {
+          "name": "n91_b2",
+          "box": [
+            112,
+            65,
+            392,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 18,
+          "pitch_x": 15.75,
+          "pitch_y": 15.75,
+          "threshold": 0.51,
+          "uncertain": 39,
+          "fill": 0.528,
+          "grid_id": "quentel1544-lotz16b_91_p2"
+        },
+        {
+          "name": "n91_b3",
+          "box": [
+            112,
+            65,
+            392,
+            510
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 15,
+          "cols": 18,
+          "pitch_x": 15.75,
+          "pitch_y": 15.75,
+          "threshold": 0.51,
+          "uncertain": 96,
+          "fill": 0.452,
+          "grid_id": "quentel1544-lotz16b_91_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n92",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n92/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n92_b1",
+          "box": [
+            80,
+            64,
+            365,
+            517
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 11,
+          "cols": 12,
+          "pitch_x": 22.45,
+          "pitch_y": 22.45,
+          "threshold": 0.647,
+          "uncertain": 63,
+          "fill": 0.523,
+          "grid_id": "quentel1544-lotz16b_92_p1"
+        },
+        {
+          "name": "n92_b2",
+          "box": [
+            80,
+            64,
+            365,
+            517
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 12,
+          "pitch_x": 22.45,
+          "pitch_y": 22.45,
+          "threshold": 0.647,
+          "uncertain": 38,
+          "fill": 0.458,
+          "grid_id": "quentel1544-lotz16b_92_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n93",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n93/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        478,
+        624
+      ],
+      "candidates": [],
+      "status": "no grid recovered on first pass",
+      "selection": "design page"
+    },
+    {
+      "page": "n94",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n94/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n94_b1",
+          "box": [
+            84,
+            60,
+            367,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 41,
+          "cols": 36,
+          "pitch_x": 7.74,
+          "pitch_y": 7.74,
+          "threshold": 0.49,
+          "uncertain": 434,
+          "fill": 0.569
+        },
+        {
+          "name": "n94_b2",
+          "box": [
+            84,
+            60,
+            367,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 18,
+          "cols": 35,
+          "pitch_x": 7.74,
+          "pitch_y": 7.74,
+          "threshold": 0.49,
+          "uncertain": 189,
+          "fill": 0.37
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page",
+      "outline_reading": {
+        "layout": "drawing",
+        "candidates": [
+          {
+            "name": "n94_d1",
+            "box": [
+              0,
+              0,
+              508,
+              624
+            ],
+            "angle": 0.0,
+            "rows": 148,
+            "cols": 120,
+            "pitch_x": 4.23,
+            "pitch_y": 4.23,
+            "threshold": 0.282,
+            "uncertain": 1407,
+            "fill": 0.382,
+            "grid_id": "quentel1544-lotz16b_94_p1"
+          }
+        ]
+      }
+    },
+    {
+      "page": "n95",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n95/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        462,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n95_b1",
+          "box": [
+            114,
+            66,
+            397,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 10,
+          "cols": 32,
+          "pitch_x": 8.8,
+          "pitch_y": 8.8,
+          "threshold": 0.541,
+          "uncertain": 129,
+          "fill": 0.531,
+          "grid_id": "quentel1544-lotz16b_95_p1"
+        },
+        {
+          "name": "n95_b2",
+          "box": [
+            114,
+            66,
+            397,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 31,
+          "pitch_x": 8.8,
+          "pitch_y": 8.8,
+          "threshold": 0.541,
+          "uncertain": 36,
+          "fill": 0.726,
+          "grid_id": "quentel1544-lotz16b_95_p2"
+        },
+        {
+          "name": "n95_b3",
+          "box": [
+            114,
+            66,
+            397,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 10,
+          "cols": 31,
+          "pitch_x": 8.8,
+          "pitch_y": 8.8,
+          "threshold": 0.541,
+          "uncertain": 59,
+          "fill": 0.468,
+          "grid_id": "quentel1544-lotz16b_95_p3"
+        },
+        {
+          "name": "n95_b4",
+          "box": [
+            114,
+            66,
+            397,
+            526
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 11,
+          "cols": 32,
+          "pitch_x": 8.8,
+          "pitch_y": 8.8,
+          "threshold": 0.541,
+          "uncertain": 58,
+          "fill": 0.44,
+          "grid_id": "quentel1544-lotz16b_95_p4"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n96",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n96/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n96_b1",
+          "box": [
+            87,
+            60,
+            365,
+            513
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 6,
+          "cols": 20,
+          "pitch_x": 13.76,
+          "pitch_y": 13.76,
+          "threshold": 0.388,
+          "uncertain": 24,
+          "fill": 0.608,
+          "grid_id": "quentel1544-lotz16b_96_p1"
+        },
+        {
+          "name": "n96_b2",
+          "box": [
+            87,
+            60,
+            365,
+            513
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 20,
+          "pitch_x": 13.76,
+          "pitch_y": 13.76,
+          "threshold": 0.388,
+          "uncertain": 18,
+          "fill": 0.487,
+          "grid_id": "quentel1544-lotz16b_96_p2"
+        },
+        {
+          "name": "n96_b3",
+          "box": [
+            87,
+            60,
+            365,
+            513
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 13,
+          "cols": 20,
+          "pitch_x": 13.76,
+          "pitch_y": 13.76,
+          "threshold": 0.388,
+          "uncertain": 101,
+          "fill": 0.608,
+          "grid_id": "quentel1544-lotz16b_96_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n97",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n97/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n97_b1",
+          "box": [
+            109,
+            61,
+            388,
+            523
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 29,
+          "cols": 17,
+          "pitch_x": 15.83,
+          "pitch_y": 15.83,
+          "threshold": 0.416,
+          "uncertain": 242,
+          "fill": 0.485,
+          "grid_id": "quentel1544-lotz16b_97_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n98",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n98/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n98_b1",
+          "box": [
+            88,
+            55,
+            370,
+            465
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 85,
+          "cols": 58,
+          "pitch_x": 4.77,
+          "pitch_y": 4.77,
+          "threshold": 0.431,
+          "uncertain": 794,
+          "fill": 0.373,
+          "grid_id": "quentel1544-lotz16b_98_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n99",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n99/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n99_b1",
+          "box": [
+            110,
+            57,
+            387,
+            518
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 21,
+          "cols": 27,
+          "pitch_x": 10.02,
+          "pitch_y": 10.02,
+          "threshold": 0.498,
+          "uncertain": 173,
+          "fill": 0.413,
+          "grid_id": "quentel1544-lotz16b_99_p1"
+        },
+        {
+          "name": "n99_b2",
+          "box": [
+            110,
+            57,
+            387,
+            518
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 14,
+          "cols": 27,
+          "pitch_x": 10.02,
+          "pitch_y": 10.02,
+          "threshold": 0.498,
+          "uncertain": 100,
+          "fill": 0.616,
+          "grid_id": "quentel1544-lotz16b_99_p2"
+        },
+        {
+          "name": "n99_b3",
+          "box": [
+            110,
+            57,
+            387,
+            518
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 8,
+          "cols": 27,
+          "pitch_x": 10.02,
+          "pitch_y": 10.02,
+          "threshold": 0.498,
+          "uncertain": 43,
+          "fill": 0.676,
+          "grid_id": "quentel1544-lotz16b_99_p3"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n100",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n100/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n100_b1",
+          "box": [
+            123,
+            62,
+            349,
+            525
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 4,
+          "cols": 16,
+          "pitch_x": 11.37,
+          "pitch_y": 11.37,
+          "threshold": 0.467,
+          "uncertain": 24,
+          "fill": 0.594,
+          "grid_id": "quentel1544-lotz16b_100_p1"
+        },
+        {
+          "name": "n100_b2",
+          "box": [
+            123,
+            62,
+            349,
+            525
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 5,
+          "cols": 16,
+          "pitch_x": 11.37,
+          "pitch_y": 11.37,
+          "threshold": 0.467,
+          "uncertain": 45,
+          "fill": 0.55,
+          "grid_id": "quentel1544-lotz16b_100_p2"
+        },
+        {
+          "name": "n100_b3",
+          "box": [
+            123,
+            62,
+            349,
+            525
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 12,
+          "cols": 19,
+          "pitch_x": 11.37,
+          "pitch_y": 11.37,
+          "threshold": 0.467,
+          "uncertain": 89,
+          "fill": 0.592,
+          "grid_id": "quentel1544-lotz16b_100_p3"
+        },
+        {
+          "name": "n100_b4",
+          "box": [
+            123,
+            62,
+            349,
+            525
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 6,
+          "cols": 18,
+          "pitch_x": 11.37,
+          "pitch_y": 11.37,
+          "threshold": 0.467,
+          "uncertain": 53,
+          "fill": 0.491,
+          "grid_id": "quentel1544-lotz16b_100_p4"
+        },
+        {
+          "name": "n100_b5",
+          "box": [
+            123,
+            62,
+            349,
+            525
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 10,
+          "cols": 19,
+          "pitch_x": 11.37,
+          "pitch_y": 11.37,
+          "threshold": 0.467,
+          "uncertain": 51,
+          "fill": 0.6,
+          "grid_id": "quentel1544-lotz16b_100_p5"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n101",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n101/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        508,
+        624
+      ],
+      "candidates": [
+        {
+          "name": "n101_b1",
+          "box": [
+            0,
+            68,
+            470,
+            582
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 36,
+          "cols": 32,
+          "pitch_x": 14.2,
+          "pitch_y": 14.2,
+          "threshold": 0.553,
+          "uncertain": 342,
+          "fill": 0.484
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n102",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/Quentel1544EinNewMET/page/n102/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1275,
+        1651
+      ],
+      "candidates": [
+        {
+          "name": "n102_b1",
+          "box": [
+            172,
+            205,
+            1142,
+            307
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 36,
+          "pitch_x": 27.1,
+          "pitch_y": 27.1,
+          "threshold": 0.827,
+          "uncertain": 32,
+          "fill": 0.653
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-quentel1544-lotz16b",
+  "source_url": "https://www.metmuseum.org/art/collection/search/354658",
+  "object": {
+    "code": "quentel1544-lotz16b",
+    "title": "Ein new kunstlich Modelbuch...",
+    "author": "",
+    "publisher": "Peter Quentel",
+    "place": "Cologne",
+    "year": 1544,
+    "first_edition": 1536,
+    "holder": "The Metropolitan Museum of Art",
+    "accession": "22.84.1",
+    "record_url": "https://www.metmuseum.org/art/collection/search/354658",
+    "rights": "Public-domain designs. Met Open Access source images (CC0).",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 191 draft grids",
+    "work_group": "quentel-600",
+    "notes": "Lotz 16b. The existing Quentel 1544 BnF dataset is Lotz 17, a distinct work."
+  },
+  "overview": {
+    "archive_page_count": 103,
+    "eligible_design_pages": 99,
+    "archive_date_as_listed": "1544"
+  },
+  "references": [],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/Quentel1544EinNewMET",
+      "role": "exact source scan"
+    }
+  ]
+}
