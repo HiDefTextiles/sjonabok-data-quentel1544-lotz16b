@@ -1,0 +1,4 @@
+chart_a,row_a,col_a,chart_b,row_b,col_b,cells_a,cells_b,iou
+quinty1527_n24_b1,2,7,quentel1544-lotz16b_98_p1,2,6,23,23,1.000
+quinty1527_n24_b1,2,25,quentel1544-lotz16b_98_p1,2,24,16,16,1.000
+quinty1527_n24_b1,17,6,quentel1544-lotz16b_98_p1,17,5,92,92,1.000
