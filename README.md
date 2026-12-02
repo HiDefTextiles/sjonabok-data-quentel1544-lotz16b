@@ -1,6 +1,6 @@
 # Ein new kunstlich Modelbuch... (1544)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-quentel1544-lotz16b/) contains 164 draft counted grids from 70 pages. The first-pass report covers all 103 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-quentel1544-lotz16b/) contains 164 draft counted grids from 70 pages. The first-pass report covers all 103 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Lotz 16b. The existing Quentel 1544 BnF dataset is Lotz 17, a distinct work.
 
